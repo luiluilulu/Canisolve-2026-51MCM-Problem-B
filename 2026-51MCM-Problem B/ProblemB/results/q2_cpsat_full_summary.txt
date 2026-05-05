@@ -1,0 +1,12 @@
+B题问题二 CP-SAT 交叉验证
+
+状态：OPTIMAL
+SGS当前上界：163764 s (45:29:24)
+组合理论下界：146084 s (40:34:44)
+CP-SAT最好上界：163764 s (45:29:24)
+CP-SAT最好下界：163764 s (45:29:24)
+CP-SAT内部gap：0.00%
+相对组合理论下界gap：12.10%
+
+可行性检查：
+- Q2 CP-SAT schedule passed all feasibility checks.

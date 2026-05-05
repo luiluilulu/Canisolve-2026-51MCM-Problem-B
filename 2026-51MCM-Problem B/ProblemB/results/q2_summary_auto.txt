@@ -1,0 +1,20 @@
+B题问题二计算结果
+
+策略：SGS-random-key-GA-1
+总完成时间：163764 s (45:29:24)
+手工组合理论下界 LB_comb：146084 s (40:34:44)
+主对比下界 LB_2m（放松M1/M2/M3，仅保留M4/M5联合约束）：163534 s (45:25:34)
+相对 LB_2m 差距：230 s (0.14%)
+CP-SAT 完整模型证明最优值：163764 s
+最终最优性 gap：0.00%
+
+下界演进：
+  M5资源+最短路径: 136450s
+  +释放时间+尾链:  146084s (手工组合 LB_comb)
+  +M4/M5联合松弛: 163534s (主对比下界 LB_2m, gap vs 最优 0.14%)
+  +全设备约束:     163764s (CP-SAT OPTIMAL, gap 0.00%)
+
+随机键GA候选序列记录见 q2_random_key_ga_candidates.csv。
+
+可行性检查：
+- Q2 schedule passed all feasibility checks.

@@ -1,0 +1,7 @@
+﻿维度,评分,说明
+架构设计,★★★★☆,datamodelssolversutils 四层清晰，RKGASA 独立模块，`sequence_tools` 良好复用
+可运行性,★★★★☆,Excel 文件用对即正常运行（Q1Q2Q3 全通过）
+正确性,★★★★★,三问结果均与预期一致，Q2 CP-SAT OPTIMAL，Q3 达到下界
+鲁棒性,★★★★☆,Q3 有 fallback 机制，较 ProblemB(1) 显著改进
+代码风格,★★★★☆,类型注解、frozen dataclass、函数式风格
+文档一致性,★★★☆☆,RKGA 变异细节与代码有出入

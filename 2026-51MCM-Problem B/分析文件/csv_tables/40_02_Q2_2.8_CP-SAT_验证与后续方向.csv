@@ -1,0 +1,7 @@
+﻿指标,数值
+RKGA+SGS 自动候选,163764s
+构造序列 + SGS 可行上界,163764s
+CP-SAT best objective,163764s
+CP-SAT best bound,163764s
+CP-SAT gap,0.00%
+状态,OPTIMAL

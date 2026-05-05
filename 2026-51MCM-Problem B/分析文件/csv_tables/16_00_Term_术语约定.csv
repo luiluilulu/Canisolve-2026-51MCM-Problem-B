@@ -1,0 +1,12 @@
+﻿术语,英文缩写,说明
+资源受限项目调度问题,RCPSP,含工序先后关系和资源容量限制的调度问题
+柔性作业车间调度问题,FJSP,每道工序可由多个设备实例之一完成的调度问题
+调度生成方案,SGS,Schedule Generation Scheme，逐步选择可开工工序并安排设备的解码器
+随机键遗传算法,RKGA,"Random-Key Genetic Algorithm，用 [0,1] 连续键编码工序偏好的遗传算法"
+最大完工时间,makespan,即 ，本文优化目标为最小化该值
+协同工序,cooperative process,"需两类设备同步投入并独立完成各自工程量的工序（如 B4, D4）"
+瓶颈设备,bottleneck equipment,台数少且总作业时间长的设备类型；问题2中  各1台，问题3各有2台
+跨班组协同,cross-crew cooperation,同一工序的两类设备可来自不同班组但同步开工（仅问题3、4）
+班组分配方案,CrewAssignment,瓶颈设备 M₄M₅ 各任务指定由班组1还是班组2承担（Q3外层枚举）
+适应度字典序,lexicographic fitness,优先比较 ，相同则比 ，再相同比
+下界演进,lower bound hierarchy,从松到紧的四层下界：M₅资源→手工组合→双机联合→CP-SAT完整

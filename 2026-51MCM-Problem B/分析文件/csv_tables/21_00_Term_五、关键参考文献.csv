@@ -1,0 +1,8 @@
+﻿论文名称,作者,年份,来源,关联
+Adaptation in Natural and Artificial Systems,John Holland,1975,University of Michigan Press,GA理论基础
+Optimization by Simulated Annealing,Kirkpatrick et al.,1983,"Science, 220(4598)",SA理论基础
+A fast and elitist multiobjective genetic algorithm NSGA-II,Deb et al.,2002,"IEEE TEVC, 6(2)",GA精英策略参考
+The Hungarian Method for the Assignment Problem,H.W. Kuhn,1955,Naval Research Logistics Quarterly,设备指派子问题
+Critical-Path Planning and Scheduling,Kelley & Walker,1959,Proc. Eastern Joint Computer Conf.,CPM  关键路径分析
+Integer Programming,Laurence Wolsey,1998,Wiley,ILP建模参考
+Ant system optimization by a colony of cooperating agents,Dorigo et al.,1996,"IEEE Trans. SMC, 26(1)",ACO算法参考

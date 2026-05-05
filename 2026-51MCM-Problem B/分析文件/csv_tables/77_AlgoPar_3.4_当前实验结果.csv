@@ -1,0 +1,8 @@
+﻿项目,数值
+RKGA 最优候选首次发现代数,第 17 代
+RKGA 最优,163764s
+瓶颈空闲时间,66748s
+瓶颈转运时间,6005s
+相对  差距,0.141%
+相对 CP-SAT 最优值差距,0.000%
+候选输出文件,`ProblemBresultsq2_random_key_ga_candidates.csv`

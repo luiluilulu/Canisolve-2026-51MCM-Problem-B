@@ -1,0 +1,7 @@
+﻿参数,代码值
+时间上限 `time_limit_seconds`,60s
+并行 worker 数,8
+是否计入转运 `use_transit`,True
+是否使用 SGS 热启动 `use_hint`,True
+随机种子,51
+验证结果,，最优

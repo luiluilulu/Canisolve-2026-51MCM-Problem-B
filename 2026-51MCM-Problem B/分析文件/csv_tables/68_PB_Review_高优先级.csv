@@ -1,0 +1,2 @@
+﻿#,问题,文件,修改
+1,主输出应为最优结果,`main.py71-72`,"`best_q2 = min(q2_optimized, q2_control, key=...)` 作为主输出"

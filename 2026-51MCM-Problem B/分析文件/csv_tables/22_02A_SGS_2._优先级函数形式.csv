@@ -1,0 +1,7 @@
+﻿指标,代码字段,定义,取值归一化,作用
+,`chain`,工序  到所在车间结束的剩余链长度,`chain_remaining  max_chain_remaining`,防止 C、D 等长链车间被拖后
+,`bottleneck`,是否需要瓶颈设备  或,是为1，否为0,提高瓶颈设备相关工序优先级
+,`highspeed`,是否需要高速抛光机,是为1，否为0,单独强调最强瓶颈
+,`duration`,工序自身持续时间强度,`p_j  max_duration`，其中,长工序适度提前
+,`earliest`,当前状态下预计开工时刻,`S_j  horizon_scale`,惩罚暂时很晚才能开工的工序
+,`completion`,当前状态下预计完工时刻,`C_j  horizon_scale`,惩罚预计完工过晚的候选

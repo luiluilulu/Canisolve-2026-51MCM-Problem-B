@@ -1,0 +1,21 @@
+B题问题一计算结果
+
+情形：不计初始转运
+初始转运时间：0 s
+最短完成时间：41400 s (11:30:00)
+调度表：
+  1. A1 | Precision Filling Machine1-1 | 00:00:00-01:30:00 | 5400 s
+  2. A1 | Automated Conveying Arm1-1 | 00:00:00-01:12:00 | 4320 s
+  3. A2 | High-speed Polishing Machine1-1 | 01:30:00-06:30:00 | 18000 s
+  4. A2 | Industrial Cleaning Machine1-1 | 01:30:00-03:30:00 | 7200 s
+  5. A3 | Automatic Sensing Multi-Function Machine1-1 | 06:30:00-11:30:00 | 18000 s
+
+情形：计入初始转运
+初始转运时间：200 s
+最短完成时间：41600 s (11:33:20)
+调度表：
+  1. A1 | Precision Filling Machine1-1 | 00:03:20-01:33:20 | 5400 s
+  2. A1 | Automated Conveying Arm1-1 | 00:03:20-01:15:20 | 4320 s
+  3. A2 | High-speed Polishing Machine1-1 | 01:33:20-06:33:20 | 18000 s
+  4. A2 | Industrial Cleaning Machine1-1 | 01:33:20-03:33:20 | 7200 s
+  5. A3 | Automatic Sensing Multi-Function Machine1-1 | 06:33:20-11:33:20 | 18000 s

@@ -1,0 +1,6 @@
+﻿参数,代码值,含义
+`max_assignments`,500,最多保留 500 个瓶颈班组分配候选
+`local_search_top`,40,对前 40 个基线分配运行多权重 SGS
+`random_key_top_assignments`,5,对前 5 个优质分配运行 RKGA
+RKGA 早停,开启,若候选达到  即停止
+候选输出文件,`q3_random_key_ga_candidates.csv`,记录 RKGA 候选序列

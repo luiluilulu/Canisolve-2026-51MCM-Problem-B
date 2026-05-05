@@ -1,0 +1,20 @@
+B题问题二 CP-SAT 交叉验证
+
+状态：OPTIMAL
+SGS当前上界：163764 s (45:29:24)
+组合理论下界：146084 s (40:34:44)
+CP-SAT最好上界：161884 s (44:58:04)
+CP-SAT最好下界：161884 s (44:58:04)
+CP-SAT内部gap：0.00%
+相对组合理论下界gap：10.82%
+
+可行性检查：
+- High-speed Polishing Machine1-1: C->D before D4 requires 260s, has 0s
+- High-speed Polishing Machine1-1: D->C before C4_2 requires 260s, has 0s
+- High-speed Polishing Machine1-1: B->C before C4_3 requires 550s, has 0s
+- High-speed Polishing Machine1-1: C->D before D6 requires 260s, has 0s
+- Automatic Sensing Multi-Function Machine1-1: D->C before C5_1 requires 260s, has 0s
+- Automatic Sensing Multi-Function Machine1-1: D->C before C5_2 requires 260s, has 0s
+- Automatic Sensing Multi-Function Machine1-1: C->B before B4 requires 550s, has 0s
+- Automatic Sensing Multi-Function Machine1-1: B->A before A3 requires 510s, has 0s
+- Automatic Sensing Multi-Function Machine1-1: A->C before C5_3 requires 525s, has 0s

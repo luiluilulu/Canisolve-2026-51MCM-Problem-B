@@ -1,0 +1,9 @@
+config,population,generations,mutation_probability,mutation_sigma,seed,best_generation,makespan_seconds,gap_vs_lb_163534_percent,gap_vs_cpsat_opt_163764_percent,runtime_seconds,process_order
+default_old,60,80,0.03,0.05,20260502,27,166404,1.755,1.612,11.2,
+more_gen,60,200,0.03,0.05,20260502,27,166404,1.755,1.612,27.5,
+larger,120,160,0.03,0.05,20260502,17,163764,0.141,0.000,42.9,D1 C1 C2 D2 C3_1 D3 A1 A2 C4_1 D4 C5_1 C3_2 C4_2 E1 E2 E3 D5 C5_2 B1 B2 B3 B4 A3 C3_3 C4_3 C5_3 D6
+more_mut,90,160,0.06,0.06,20260502,17,163764,0.141,0.000,53.3,D1 C1 C2 D2 C3_1 D3 A1 A2 C4_1 D4 C5_1 C3_2 C4_2 E1 E2 E3 D5 C5_2 B1 B2 B3 B4 A3 C3_3 C4_3 C5_3 D6
+low_mut,90,160,0.015,0.03,20260502,27,166404,1.755,1.612,38.8,
+seed_11,120,160,0.03,0.05,11,,168885,3.273,3.127,43.0,
+seed_29,120,160,0.03,0.05,29,,165664,1.303,1.160,42.6,
+seed_77,120,160,0.03,0.05,77,,165664,1.303,1.160,42.7,
